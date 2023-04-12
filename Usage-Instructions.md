@@ -1,5 +1,3 @@
-# X32 Supervillian Gizmo
-
 Date: `12 April 2023`
 
 Follow this guide if you need to set up the `X32` for general speech.
