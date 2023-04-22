@@ -13,7 +13,7 @@ Follow this guide if you need to set up the `X32` for general speech.
 
 3. Wait for the **green** indicator to change from ***flashing*** to ***solid*** green (this means the WiFi is connected).
 
-4. Press and hold down the **yellow** button for at least `3` seconds; release the button after the second flash.
+4. Press and hold down the **blue** button for at least `3` seconds; release the button after the second flash.
 
 6. The task is now complete, therefore **please turn off this box to conserve the battery for the next user**.  It is no-longer needed for the session.
 
