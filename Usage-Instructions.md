@@ -1,6 +1,6 @@
-Date: `12 April 2023`
+Date: `22 April 2023`
 
-Follow this guide if you need to set up the `X32` for general speech.
+# To set up the `X32` for general speech:
 
 1. Turn on the sound system (see printed guide if needed).
 
@@ -13,7 +13,7 @@ Follow this guide if you need to set up the `X32` for general speech.
 
 3. Wait for the **green** indicator to change from ***flashing*** to ***solid*** green (this means the WiFi is connected).
 
-4. Press and hold down the **blue** button for at least `3` seconds; release the button after the second flash.
+4. Press and hold down the **yellow** button for at least `3` seconds; release the button after the second flash.
 
 6. The task is now complete, therefore **please turn off this box to conserve the battery for the next user**.  It is no-longer needed for the session.
 
@@ -26,8 +26,23 @@ The following will be enabled:
 
 The band microphones/instruments will be disabled.
 
-When the meeting is finished, please remember to turn off the sound system (see printed guide if needed).
+When the meeting is finished, please remember to turn off the sound system (see printed guide if needed).  *Thank you.*
 
-*Thank you.*
+# Quick reference:
+
+Button | Action | Purpose
+:--- | :--- | :---
+blue | short press | band are singing
+green | short press | worship leader speaking
+green | long press | worship leader mumbling
+white | short press | lectern user mumbling
+yellow | short press | lectern microphone
+yellow | v. long press | initialise settings
+left mute | - | mute all band group
+right mute | - | mute all speech group
+
+NB: speech group does *not* include singing microphones used by the band
+
+
 
 ---
