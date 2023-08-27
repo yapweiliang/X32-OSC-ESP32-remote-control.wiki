@@ -32,14 +32,16 @@ When the meeting is finished, please remember to turn off the sound system (see 
 
 Button | Action | Purpose
 :--- | :--- | :---
-blue | short press | band are singing
-green | short press | worship leader speaking
-green | long press | worship leader mumbling
+blue (*) | short press | band are singing
+green (*) | short press | worship leader speaking
+green (*) | long press | worship leader mumbling
 white | short press | lectern user mumbling
 yellow | short press | lectern microphone
 yellow | v. long press | initialise settings
 left mute | - | mute all band group
 right mute | - | mute all speech group
+
+(*) blue and green buttons are duplicated in the external footswitch
 
 NB: speech group does *not* include singing microphones used by the band
 
