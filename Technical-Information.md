@@ -20,13 +20,14 @@ normal  | sends OSC instructions, `/xremote` used to monitor response from X32
 
 Button | Short Press | Long Press | LED meaning (in *normal* mode)
 ---: | --- | --- | ---
-Blue    | snippet 11 | - | X32 has received and echoed back
-Green   | snippet 12 | snippet 15 | X32 has received and echoed back
+Blue (*)    | snippet 11 | - | X32 has received and echoed back
+Green (*)  | snippet 12 | snippet 15 | X32 has received and echoed back
 White   | snippet 16 | - | X32 has received and echoed back 
 Yellow  | snippet 13 | snippet 10 | X32 has received and echoed back
 Red (L) | mute group 6 | - | mute status
 Red (R) | mute DCA 5 | - | mute status
 
+(*) Blue and Green duplicated in external footswitch (tip=Blue, ring=Green)
 ## Status Indicators
 
 Status Indicator | Meaning
